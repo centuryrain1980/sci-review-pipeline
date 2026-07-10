@@ -1,0 +1,31 @@
+{
+  "package_dir": ".",
+  "package_dir_abs": "C:\\Users\\centu\\Documents\\Codex\\2026-06-28\\xia-2\\outputs\\sci-review-pipeline\\outputs_demo\\submission_package_bad",
+  "checked_at": "2026-07-10T18:55:33",
+  "files": {
+    "manuscript": "manuscript.docx",
+    "cover_letter": "cover_letter.txt",
+    "highlights": null,
+    "figures_dir": null,
+    "supplementary": null,
+    "graphical_abstract": null
+  },
+  "figures": {
+    "directory": null,
+    "count": 0,
+    "names": []
+  },
+  "metadata": {
+    "orcid": false,
+    "coi": false,
+    "funding": false,
+    "credit": false,
+    "license": false,
+    "ethics": false
+  },
+  "scores": {
+    "files": "2/6",
+    "metadata": "0/6",
+    "ready_to_submit": false
+  }
+}
